@@ -57,6 +57,17 @@ const projectsData = [
     github: "https://github.com/SyedAliMehdii/Github-Repo-Multi-Agent-Bug-Fixer",
     demo: "https://git-repo-bug-fixer.streamlit.app/",
     date: "2026-07-02"
+  },
+  {
+    id: 2,
+    title: "WhatsApp AI Receptionist",
+    description: "WhatsApp AI receptionist that replies to customer messages and voice notes, books appointments through Google Calendar, and hands chats over to staff during business hours.",
+    category: "agentic-ai",
+    tags: ["n8n", "WhatsApp Cloud API", "OpenRouter", "Google Calendar", "PostgreSQL"],
+    image: "assets/project-images/whatsapp-ai-receptionist.png",
+    github: "#",
+    demo: "#",
+    date: "2026-11-30"
   }
 ];
 
