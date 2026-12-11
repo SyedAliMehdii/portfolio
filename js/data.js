@@ -1,7 +1,7 @@
 // ===== TYPING TEXT DATA =====
 const typingTexts = [
   "AI Engineer",
-  "Generative AI Engineer",
+  "AI Automation Engineer",
   "Agentic AI Engineer"
 ];
 
@@ -37,9 +37,9 @@ const skillsData = [
 
   // Backend, Cloud & DevOps
   { name: "Supabase", level: 60 },
+  { name: "PostgreSQL", level: 60 },
   { name: "Azure AI", level: 60 },
   { name: "Git & Github", level: 85 },
-  { name: "Docker", level: 60 }
 ];
 
 // ===== PROJECTS DATA =====
@@ -85,6 +85,6 @@ const aboutInfoData = [
 const aboutStatsData = [
   { number: "12+", label: "Certifications" },
   { number: "2+", label: "Internships" },
-  { number: "1+", label: "Projects" },
-  { number: "7+", label: "Courses" }
+  { number: "2+", label: "Projects" },
+  { number: "8+", label: "Courses" }
 ];
