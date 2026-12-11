@@ -65,7 +65,7 @@ const projectsData = [
     category: "agentic-ai",
     tags: ["n8n", "WhatsApp Cloud API", "OpenRouter", "Google Calendar", "PostgreSQL"],
     image: "assets/project-images/whatsapp-ai-receptionist.png",
-    github: "#",
+    github: "https://github.com/SyedAliMehdii/N8N-WhatsApp-AI-Receptionist",
     demo: "#",
     date: "2026-11-30"
   }
