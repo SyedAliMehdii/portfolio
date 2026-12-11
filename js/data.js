@@ -1,6 +1,6 @@
 // ===== TYPING TEXT DATA =====
 const typingTexts = [
-  "AI/ML Engineer",
+  "AI Engineer",
   "Generative AI Engineer",
   "Agentic AI Engineer"
 ];
@@ -8,10 +8,10 @@ const typingTexts = [
 // ===== EXPERIENCE DATA =====
 const experienceData = [
   {
-    role: "Backend AI Engineer - Intern",
-    company: "FlyRank AI",
-    duration: "Aug 2026 - Present",
-    description: "Developing Python backend services and REST APIs for generative AI applications, while integrating multi-agent workflows to build and support robust AI-driven tools."
+    role: "Founder",
+    company: "Aevonode",
+    duration: "Oct 2026 - Present",
+    description: "Building AI Receptionists and workflow automation for service businesses. Handling customer enquiries, appointments and follow-ups over WhatsApp. Built staff handoff rules so a person can take over during business hours."
   },
   {
     role: "Artificial Intelligence Intern",
@@ -25,21 +25,21 @@ const experienceData = [
 const skillsData = [
   // Core Languages & Data Analysis
   { name: "Python", level: 85 },
+  { name: "Numpy", level: 85 },
   { name: "Pandas", level: 88 },
+  { name: "Matplotlib", level: 85 },
   { name: "Scikit-Learn", level: 80 },
 
   // Generative AI & Agentic Frameworks
   { name: "RAG / LLMs", level: 80 },
-  { name: "LangChain", level: 80 },
-  { name: "LangGraph", level: 68 },
   { name: "CrewAI", level: 70 },
   { name: "n8n", level: 90 },
 
   // Backend, Cloud & DevOps
-  { name: "FastAPI", level: 70 },
-  { name: "Azure AI", level: 65 },
+  { name: "Supabase", level: 60 },
+  { name: "Azure AI", level: 60 },
   { name: "Git & Github", level: 85 },
-  { name: "Docker", level: 65 }
+  { name: "Docker", level: 60 }
 ];
 
 // ===== PROJECTS DATA =====
