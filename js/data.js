@@ -1,6 +1,7 @@
 // ===== TYPING TEXT DATA =====
 const typingTexts = [
   "AI Engineer",
+  "Founder at Aevonode",
   "AI Automation Engineer",
   "Agentic AI Engineer"
 ];
